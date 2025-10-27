@@ -26,12 +26,3 @@ O site foi desenvolvido para:
 
 ---
 
-## ⚡ Funcionalidades
-- Sistema de templates em JavaScript.
-- Formulários com validação de dados.
-- Cadastro de voluntários.
-- Galeria de animais para adoção.
-- Responsividade total.
-- Navegação acessível para todos os usuários.
-
----
