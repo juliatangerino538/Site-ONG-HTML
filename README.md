@@ -4,6 +4,8 @@
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white)
 
+link da primeira parte do site: https://juliatangerino538.github.io/Site-ONG-HTML/
+
 ---
 
 ## 🌟 Sobre a ONG
